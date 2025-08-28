@@ -2,7 +2,7 @@ let img = ["images/car1.jpg", "images/car2.jpg", "images/car3.jpg", "images/car4
 let images = document.getElementById('images');
 let num = 0
 images.src = (img[num]);
-console.log(num);
+// console.log(num);
 
 function next() {
     if (num == img.length - 1) {
